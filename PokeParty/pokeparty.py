@@ -58,7 +58,7 @@ def difficulty(mode, stage):
     if mode == "elite":
         idx = min(stage, len(tiers) - 1)
         return tiers[idx]
-    idx = min(stage // 2, len(tiers) - 1)
+    idx = tiers.index(random.choice(tiers))
     return tiers[idx]
 
 def enemyteam(pool, level, count=teamcap):
